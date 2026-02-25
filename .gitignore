@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Ollama model cache (optional)
+.ollama/models/
+
+# Local IDE configs
+.vscode/
+.idea/
+
+# Environment variables
+.env
